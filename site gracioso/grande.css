@@ -1,0 +1,141 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-size: 13px;
+  font-family: "Noto Sans Mono", monospace;
+  margin: auto; /* espaço para o header */
+  width: 70rem;
+  height: 100%;
+  margin-bottom: 40px;
+ background-image: url('fundo.png');
+ background-repeat: repeat;
+ background-size: 80px;
+  
+}
+header {
+  font-size: 17px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 15px;
+  background:rgba(175, 113, 149, 0.774);
+  margin: 15px auto 10px; /* espaço para o header */
+  width: 70rem;
+}
+.menu-topo a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  margin: 0 10px;
+  font-weight: bold;
+}
+.container {
+  display: grid;
+  grid-template-columns: 200px 1fr 200px; /* nav | main | aside */
+  gap: 10px;
+    align-items: stretch;
+    
+}
+nav.lateral,
+main,
+aside {
+  align-self: flex-start;
+  border-radius: 10px;
+  padding: 15px;
+  background: #fffafa;
+  justify-content: left;
+  text-align: left; 
+}
+li{
+  margin-left: 20px;
+  color: rgb(81, 75, 82);
+}
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+summary.h1{
+  font-weight: bold;
+  cursor: pointer;
+  margin: 8px;
+  font-size: 16px;
+  color: rgb(30, 28, 31);
+}
+img{
+  image-rendering: pixelated;
+}
+.banner{
+  border-radius: 10px;
+}
+.rostos{
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  margin-bottom: 8px;  
+}
+main.artigos{
+  min-height: 40rem ;
+}
+div.artigos{
+  display:flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+nav.artigo{
+  align-self: flex-start;
+  border-radius: 10px;
+  padding: 15px;
+  background: #fffafa;
+  justify-content: left;
+  text-align: left; 
+  overflow-y: auto;
+  height: 40rem;
+}
+h2,h1{
+  text-align: center;
+  padding: 15px;
+}
+h3{
+  padding: 15px;
+}
+main.maranhao{
+  display:flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-radius: 10px;
+  background: #fffafa;
+  padding: 15px;
+}
+table {
+  width: 100%;
+  border: 1px solid #000000;
+  border-radius: 10px;
+  padding: 15px;
+}
+figcaption{
+  text-align: center;
+  color:rgb(81, 75, 82)
+}
+footer {
+  position: fixed;   /* fixa na tela */
+  bottom: 0;         /* encosta no fundo */
+  right: 0;          /* encosta no canto direito */
+  padding: 10px 20px;
+}
+.anjo{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+a{
+  text-decoration: none;
+  color:inherit;
+}
